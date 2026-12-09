@@ -2,7 +2,9 @@
 
 The multi-user web version of logAi, for apps that don't run on a server of your own. Each user signs up,
 adds their apps, and brings their own AI key and Telegram bot. The single-server install described in the
-main README doesn't need any of this.
+[server guide](server.md) doesn't need any of this.
+
+![The overview page](screenshots/overview.png)
 
 ## What it reads
 
@@ -30,7 +32,8 @@ any error can be explained from the page.
   make it fetch arbitrary URLs.
 - Failed logins are limited to 10 per IP and per email every 15 minutes, sign-ups to 5 per IP per hour, and
   ingest to 300 requests per source per minute (512 KB per request).
-- The pages run no JavaScript and are served with a strict Content-Security-Policy.
+- The signed-in pages run no JavaScript. The landing page runs one script, served from the same origin, for its
+  animation. Every page is served with a strict Content-Security-Policy, and the fonts are self-hosted.
 
 ## Run it
 
